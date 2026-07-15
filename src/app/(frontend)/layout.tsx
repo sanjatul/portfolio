@@ -21,12 +21,9 @@ export default async function RootLayout(props: { children: React.ReactNode }) {
 
   return (
     <html lang="en" className={inter.variable}>
-      <body>
-        <div className="fixed inset-0 -z-10 overflow-hidden">
-          <img src="/Animated-Bg.svg" className="w-full h-full object-cover" alt="" />
-        </div>
+      <body className="flex min-h-screen flex-col">
         <Navbar />
-        <main className="pt-[72px]">{children}</main>
+        <main className="flex-1 pt-[64px]">{children}</main>
         <Footer />
       </body>
     </html>
